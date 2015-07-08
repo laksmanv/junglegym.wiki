@@ -4,8 +4,11 @@ To survive.
 
 **Gameplay Mechanics**
 
-Side scrolling infinite runner, a monkey will be constantly
+Side scrolling infinite runner, a demon monkey will be constantly
 running on the ground or swinging from ceiling.
+
+(avoid vanilla brown/cute monkey look, something artsy, like
+evil monkeys in temple run)
 
 **Level Design**
 
