@@ -32,7 +32,12 @@ Menu to replay, tweet score, or upgrade to
 full version (no ads) 
 
 Classes/CCBs
+Monkey running
+Monkey Swinging
 
+Splash Screen
+Level 1-10
+Retry Screen
 
 **MVP Milestones**
 
