@@ -35,3 +35,9 @@ Classes/CCBs
 
 
 **MVP Milestones**
+
+Finish all art work
+
+Get monkey side scrolling + jumping
+
+Create 10 levels 
