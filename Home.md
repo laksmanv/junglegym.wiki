@@ -17,6 +17,8 @@ There is only one level, the user plays as a monkey jumping
 and making its way through the jungle. Goal is to get
 the highest score.
 
+Reward after completing a stretch is a stretch of swinging above
+
 **Technical**
 
 Controls 
