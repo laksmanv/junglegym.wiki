@@ -29,7 +29,8 @@ Scenes
 Main Menu - Title screen "Jungle Gym" with 
 game in the background. Play button 
 
-Game starts, monkey is running until it dies
+Game starts, monkey is running and jumping
+over obstacles/pits
 
 Menu to replay, tweet score, or upgrade to 
 full version (no ads) 
@@ -40,7 +41,10 @@ Monkey running
 
 Monkey Swinging
 
-Platform obstacles to jump over
+
+Ground Platform obstacles to jump over
+
+Ceiling Platform Vines
 
 Splash Screen
 
@@ -54,10 +58,10 @@ Weekend: Create start screen and first level
 
 Week 1: Get monkey running
 
-Week 2: Create randomization obstacles
+Week 2: Create randomized obstacles
 
 Week 3: Make monkey jump
 
 Week 4: Add swinging reward
 
-Week 5: Polish, test 
+Week 5: Add scoring, retry screen, polish/test
