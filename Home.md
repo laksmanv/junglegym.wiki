@@ -1,10 +1,11 @@
 **Objective**
 
-To survive. 
+To survive as log as possible running through a jungle by avoiding obstacles and jumping/swinging
+from platform to platform. 
 
 **Gameplay Mechanics**
 
-Side scrolling infinite runner, a demon monkey will be constantly
+Side scrolling infinite runner, a monkey will be constantly
 running on the ground or swinging from ceiling.
 
 (avoid vanilla brown/cute monkey look, something artsy, like
@@ -17,7 +18,7 @@ There is only one level, the user plays as a monkey jumping
 and making its way through the jungle. Goal is to get
 the highest score.
 
-Reward after completing a stretch is a stretch of swinging above
+Reward after completing a stretch is a longer stretch of swinging above
 
 **Technical**
 
@@ -34,17 +35,29 @@ Menu to replay, tweet score, or upgrade to
 full version (no ads) 
 
 Classes/CCBs
+
 Monkey running
+
 Monkey Swinging
 
+Platform obstacles to jump over
+
 Splash Screen
-Level 1-10
+
+Level
+
 Retry Screen
 
 **MVP Milestones**
 
-Finish all art work
+Weekend: Create start screen and first level
 
-Get monkey side scrolling + jumping
+Week 1: Get monkey running
 
-Create 10 levels 
+Week 2: Create randomization obstacles
+
+Week 3: Make monkey jump
+
+Week 4: Add swinging reward
+
+Week 5: Polish, test 
