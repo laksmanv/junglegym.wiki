@@ -30,25 +30,16 @@ Main Menu - Title screen "Jungle Gym" with
 game in the background. Play button 
 
 Game starts, monkey is running and jumping
-over obstacles/pits
+from post to post
 
 Menu to replay, tweet score, or upgrade to 
 full version (no ads) 
 
-Classes/CCBs
+Ground Posts to jump from 
 
-Monkey running
-
-Monkey Swinging
-
-
-Ground Platform obstacles to jump over
-
-Ceiling Platform Vines
+Light up posts when jumped on
 
 Splash Screen
-
-Level
 
 Retry Screen
 
@@ -62,6 +53,4 @@ Week 2: Create randomized obstacles
 
 Week 3: Make monkey jump
 
-Week 4: Add swinging reward
-
-Week 5: Add scoring, retry screen, polish/test
+Week 4: Add scoring, retry screen, polish/test
